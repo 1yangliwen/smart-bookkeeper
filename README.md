@@ -10,6 +10,22 @@
 
 ---
 
+## 📸 界面预览
+
+<div align="center">
+
+| 主界面 | 月度统计 |
+|:---:|:---:|
+| ![主界面](screenshots/main.png) | ![月度统计](screenshots/stats.png) |
+
+| 交易记录 | 手动添加 |
+|:---:|:---:|
+| ![交易记录](screenshots/transactions.png) | ![手动添加](screenshots/add-transaction.png) |
+
+</div>
+
+---
+
 ## 中文
 
 ### ✨ 功能特点
